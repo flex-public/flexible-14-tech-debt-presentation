@@ -1,0 +1,192 @@
+:root {
+  --slidev-color-primary: #ffffff;
+  --slidev-color-background: #000000;
+  --slidev-color-text: #ffffff;
+  --flex-dots-color: rgba(255, 255, 255, 0.15);
+}
+
+/* flex 브랜드 기본 스타일 */
+.slidev-layout {
+  background-color: var(--slidev-color-background);
+  color: var(--slidev-color-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* 점 패턴 배경 - flex 브랜드 아이덴티티 */
+.dots-pattern::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background-image: radial-gradient(circle, var(--flex-dots-color) 2px, transparent 2px);
+  background-size: 30px 30px;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* 그라디언트 원 효과 */
+.gradient-circle-top {
+  position: absolute;
+  top: -20%;
+  right: -10%;
+  width: 60%;
+  height: 60%;
+  background: radial-gradient(circle at center, rgba(255,255,255,0.2), transparent 70%);
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.gradient-circle-bottom {
+  position: absolute;
+  bottom: -20%;
+  left: -10%;
+  width: 50%;
+  height: 50%;
+  background: radial-gradient(circle at center, rgba(255,255,255,0.15), transparent 70%);
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+/* 타이틀 슬라이드 */
+.slide-title h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  line-height: 1.2;
+}
+
+.slide-title h2 {
+  font-size: 2rem;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+/* 퍼센트 표시 스타일 */
+.percentage-display {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--slidev-color-primary);
+  margin: 2rem 0;
+}
+
+/* flex 로고 위치 */
+.flex-logo {
+  position: absolute;
+  bottom: 40px;
+  right: 60px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  opacity: 0.8;
+}
+
+.flex-logo::before {
+  content: '●● ';
+  margin-right: 0.5rem;
+}
+
+/* 질문 카드 스타일 */
+.question-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 2rem;
+  margin: 2rem 0;
+  backdrop-filter: blur(10px);
+}
+
+/* 리스트 스타일 */
+.custom-list {
+  list-style: none;
+  padding: 0;
+}
+
+.custom-list li {
+  margin: 1.5rem 0;
+  padding-left: 2rem;
+  position: relative;
+  font-size: 1.25rem;
+  line-height: 1.6;
+}
+
+.custom-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.5rem;
+  width: 8px;
+  height: 8px;
+  background: var(--slidev-color-primary);
+  border-radius: 50%;
+}
+
+/* TOP 3 섹션 */
+.top3-section {
+  margin: 3rem 0;
+}
+
+.top3-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.top3-item {
+  font-size: 1.5rem;
+  line-height: 2;
+  margin: 2rem 0;
+}
+
+.top3-item .number {
+  display: inline-block;
+  width: 2rem;
+  height: 2rem;
+  background: var(--slidev-color-primary);
+  color: var(--slidev-color-background);
+  border-radius: 50%;
+  text-align: center;
+  line-height: 2rem;
+  margin-right: 1rem;
+  font-weight: 700;
+}
+
+/* 인용문 스타일 */
+blockquote {
+  border-left: 4px solid var(--slidev-color-primary);
+  padding-left: 2rem;
+  margin: 2rem 0;
+  font-style: italic;
+  opacity: 0.9;
+  font-size: 1.25rem;
+  line-height: 1.8;
+}
+
+/* 코드 블록 스타일 */
+pre {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 8px;
+  padding: 1.5rem !important;
+}
+
+code {
+  color: #a8dadc !important;
+}
+
+/* 애니메이션 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
