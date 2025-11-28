@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 160">
+  <defs>
+    <linearGradient id="jenkinsGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4ecdc4;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#4ecdc4;stop-opacity:0.2"/>
+    </linearGradient>
+    <linearGradient id="argoGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f39c12;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#f39c12;stop-opacity:0.2"/>
+    </linearGradient>
+    <linearGradient id="k8sGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3498db;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#3498db;stop-opacity:0.2"/>
+    </linearGradient>
+    <marker id="pipelineArrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#fff" opacity="0.6"/>
+    </marker>
+  </defs>
+
+  <!-- Git Push label -->
+  <text x="60" y="25" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Git Push</text>
+  <line x1="60" y1="32" x2="60" y2="55" stroke="#fff" stroke-width="2" opacity="0.5"/>
+  <polygon points="60,65 55,55 65,55" fill="#fff" opacity="0.5"/>
+
+  <!-- Jenkins box -->
+  <rect x="20" y="70" width="90" height="70" rx="8" fill="url(#jenkinsGrad)" stroke="#4ecdc4" stroke-width="2"/>
+  <text x="65" y="100" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">Jenkins</text>
+  <text x="65" y="118" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="10" opacity="0.8">(Build)</text>
+
+  <!-- Arrow Jenkins to ArgoCD -->
+  <line x1="115" y1="105" x2="165" y2="105" stroke="#fff" stroke-width="2" opacity="0.6" marker-end="url(#pipelineArrow)"/>
+
+  <!-- ArgoCD box -->
+  <rect x="170" y="70" width="90" height="70" rx="8" fill="url(#argoGrad)" stroke="#f39c12" stroke-width="2"/>
+  <text x="215" y="100" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">ArgoCD</text>
+  <text x="215" y="118" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="10" opacity="0.8">(Deploy)</text>
+
+  <!-- Arrow ArgoCD to K8s -->
+  <line x1="265" y1="105" x2="315" y2="105" stroke="#fff" stroke-width="2" opacity="0.6" marker-end="url(#pipelineArrow)"/>
+
+  <!-- Kubernetes box -->
+  <rect x="320" y="70" width="100" height="70" rx="8" fill="url(#k8sGrad)" stroke="#3498db" stroke-width="2"/>
+  <text x="370" y="100" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="13" font-weight="bold">K8s</text>
+  <text x="370" y="118" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="10" opacity="0.8">(Runtime)</text>
+</svg>

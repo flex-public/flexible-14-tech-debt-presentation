@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 320">
+  <defs>
+    <linearGradient id="layer1Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#9b59b6;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#9b59b6;stop-opacity:0.2"/>
+    </linearGradient>
+    <linearGradient id="layer2Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3498db;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#3498db;stop-opacity:0.2"/>
+    </linearGradient>
+    <linearGradient id="layer3Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4ecdc4;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#4ecdc4;stop-opacity:0.2"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#fff" opacity="0.6"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="325" y="25" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="14" font-weight="bold">재사용 범위에 따른 저장소 분리</text>
+
+  <!-- Layer 1: Universal Libraries -->
+  <rect x="50" y="45" width="250" height="70" rx="8" fill="url(#layer1Grad)" stroke="#9b59b6" stroke-width="2"/>
+  <text x="175" y="72" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="14" font-weight="bold">범용 라이브러리</text>
+  <text x="175" y="92" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="11" opacity="0.8">별도 저장소</text>
+
+  <text x="350" y="65" fill="#9b59b6" font-family="Arial, sans-serif" font-size="12" font-weight="bold">가장 넓은 범위</text>
+  <text x="350" y="82" fill="#fff" font-family="Arial, sans-serif" font-size="11" opacity="0.7">(여러 제품에서 사용)</text>
+  <text x="350" y="100" fill="#fff" font-family="Arial, sans-serif" font-size="10" opacity="0.6">예: logging, utils, common-spring</text>
+
+  <!-- Arrow 1 to 2 -->
+  <line x1="175" y1="115" x2="175" y2="140" stroke="#fff" stroke-width="2" opacity="0.5"/>
+  <polygon points="175,150 170,140 180,140" fill="#fff" opacity="0.5"/>
+  <text x="195" y="138" fill="#fff" font-family="Arial, sans-serif" font-size="10" opacity="0.6">의존</text>
+
+  <!-- Layer 2: Product Common -->
+  <rect x="50" y="155" width="250" height="70" rx="8" fill="url(#layer2Grad)" stroke="#3498db" stroke-width="2"/>
+  <text x="175" y="182" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="14" font-weight="bold">flex 제품 공통</text>
+  <text x="175" y="202" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="11" opacity="0.8">별도 저장소</text>
+
+  <text x="350" y="175" fill="#3498db" font-family="Arial, sans-serif" font-size="12" font-weight="bold">제품 내 공통</text>
+  <text x="350" y="192" fill="#fff" font-family="Arial, sans-serif" font-size="11" opacity="0.7">(flex 제품군에서 사용)</text>
+  <text x="350" y="210" fill="#fff" font-family="Arial, sans-serif" font-size="10" opacity="0.6">예: flex-core, flex-security</text>
+
+  <!-- Arrow 2 to 3 -->
+  <line x1="175" y1="225" x2="175" y2="250" stroke="#fff" stroke-width="2" opacity="0.5"/>
+  <polygon points="175,260 170,250 180,250" fill="#fff" opacity="0.5"/>
+  <text x="195" y="248" fill="#fff" font-family="Arial, sans-serif" font-size="10" opacity="0.6">의존</text>
+
+  <!-- Layer 3: Domain Specific -->
+  <rect x="50" y="265" width="250" height="70" rx="8" fill="url(#layer3Grad)" stroke="#4ecdc4" stroke-width="2"/>
+  <text x="175" y="292" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="14" font-weight="bold">도메인별 코드</text>
+  <text x="175" y="312" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="11" opacity="0.8">도메인 저장소</text>
+
+  <text x="350" y="285" fill="#4ecdc4" font-family="Arial, sans-serif" font-size="12" font-weight="bold">도메인 특화</text>
+  <text x="350" y="302" fill="#fff" font-family="Arial, sans-serif" font-size="11" opacity="0.7">(특정 도메인에서만 사용)</text>
+  <text x="350" y="320" fill="#fff" font-family="Arial, sans-serif" font-size="10" opacity="0.6">예: payroll, attendance, approval</text>
+</svg>

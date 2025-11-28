@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200">
+  <defs>
+    <linearGradient id="grafanaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f39c12;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#f39c12;stop-opacity:0.2"/>
+    </linearGradient>
+    <linearGradient id="logsGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4ecdc4;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#4ecdc4;stop-opacity:0.2"/>
+    </linearGradient>
+    <linearGradient id="metricsGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#9b59b6;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#9b59b6;stop-opacity:0.2"/>
+    </linearGradient>
+    <linearGradient id="tracesGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e74c3c;stop-opacity:0.5"/>
+      <stop offset="100%" style="stop-color:#e74c3c;stop-opacity:0.2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Grafana box (top) -->
+  <rect x="75" y="15" width="250" height="55" rx="8" fill="url(#grafanaGrad)" stroke="#f39c12" stroke-width="2"/>
+  <text x="200" y="40" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="14" font-weight="bold">Grafana</text>
+  <text x="200" y="58" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="10" opacity="0.8">(Dashboard &amp; Alerting)</text>
+
+  <!-- Vertical line from Grafana -->
+  <line x1="200" y1="70" x2="200" y2="95" stroke="#fff" stroke-width="2" opacity="0.4"/>
+
+  <!-- Horizontal connector line -->
+  <line x1="75" y1="95" x2="325" y2="95" stroke="#fff" stroke-width="2" opacity="0.4"/>
+
+  <!-- Vertical lines down to boxes -->
+  <line x1="75" y1="95" x2="75" y2="120" stroke="#fff" stroke-width="2" opacity="0.4"/>
+  <line x1="200" y1="95" x2="200" y2="120" stroke="#fff" stroke-width="2" opacity="0.4"/>
+  <line x1="325" y1="95" x2="325" y2="120" stroke="#fff" stroke-width="2" opacity="0.4"/>
+
+  <!-- Fluentd box -->
+  <rect x="25" y="125" width="100" height="60" rx="6" fill="url(#logsGrad)" stroke="#4ecdc4" stroke-width="2"/>
+  <text x="75" y="150" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Fluentd</text>
+  <text x="75" y="168" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="10" opacity="0.8">Logs</text>
+
+  <!-- Victoria Metrics box -->
+  <rect x="150" y="125" width="100" height="60" rx="6" fill="url(#metricsGrad)" stroke="#9b59b6" stroke-width="2"/>
+  <text x="200" y="150" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Victoria</text>
+  <text x="200" y="168" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="10" opacity="0.8">Metrics</text>
+
+  <!-- OpenTelemetry box -->
+  <rect x="275" y="125" width="100" height="60" rx="6" fill="url(#tracesGrad)" stroke="#e74c3c" stroke-width="2"/>
+  <text x="325" y="150" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="12" font-weight="bold">OTel</text>
+  <text x="325" y="168" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="10" opacity="0.8">Traces</text>
+</svg>
